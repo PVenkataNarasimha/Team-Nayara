@@ -1,0 +1,14 @@
+# Logs and scan data
+team_nayara_log.csv
+scan433.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
