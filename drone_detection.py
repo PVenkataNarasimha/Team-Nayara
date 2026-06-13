@@ -10,8 +10,8 @@ import requests
 # TELEGRAM SETTINGS
 # =====================================================
 
-BOT_TOKEN = "8853541840:AAHStZdAYivyIEzYHt62op2nElVsWbxPu8A"
-CHAT_ID = "8258616522"
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 
 telegram_sent = False
 
